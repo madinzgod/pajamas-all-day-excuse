@@ -27,9 +27,11 @@ import os
 # matter, and staying in pajamas is just cooperating.
 # v11 promotes the pajamas to coworker: loyalty, not laziness,
 # is why nobody is changing before the deadline.
+# v12 goes loyal-friend: the pajamas stayed through the worst,
+# the jeans only appear for the highlight reel.
 ENTRY = (
-    "These pajamas survived three naps and a snack run; at this "
-    "point changing would be abandoning a coworker."
+    "My pajamas stayed through three naps, a cry, and a snack "
+    "run; my jeans only visit when life looks presentable."
 )
 
 
