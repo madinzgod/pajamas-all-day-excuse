@@ -23,9 +23,11 @@ import os
 # and the universe gets blamed for the change back.
 # v9 flips it smug: pockets beat plans, preparedness is a
 # technicality and the pajamas win it.
+# v10 gives the bed agency: standing up is now a police
+# matter, and staying in pajamas is just cooperating.
 ENTRY = (
-    "My pajamas have pockets and my plans don't, so technically "
-    "I'm the most prepared person in this house."
+    "I was going to get dressed, but my bed filed a missing-"
+    "person report every time I stood up."
 )
 
 
