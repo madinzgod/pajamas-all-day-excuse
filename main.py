@@ -8,9 +8,11 @@ import os
 # being served rather than a choice being defended. The uniform
 # angle is stronger still: it reframes laziness as employment,
 # and the accidental clock-in makes the whole day a shift.
+# v3 goes human instead: a real attempt, undone by one neighbor
+# and the oldest force in the world, peer pressure.
 ENTRY = (
-    "These aren't pajamas, they're my work uniform — I work nights "
-    "in my dreams and accidentally clocked in at 9 a.m."
+    "I did put on real pants at noon, but then the doorbell rang, "
+    "it was my neighbor in pajamas, and peer pressure is real."
 )
 
 
