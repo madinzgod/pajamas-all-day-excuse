@@ -21,9 +21,11 @@ import os
 # makes the pajamas a term of surrender, not a choice.
 # v8 is the most relatable yet: real effort, zero witnesses,
 # and the universe gets blamed for the change back.
+# v9 flips it smug: pockets beat plans, preparedness is a
+# technicality and the pajamas win it.
 ENTRY = (
-    "I put on real pants for a video call, nobody noticed, so I "
-    "took it as a sign from the universe and changed back."
+    "My pajamas have pockets and my plans don't, so technically "
+    "I'm the most prepared person in this house."
 )
 
 
