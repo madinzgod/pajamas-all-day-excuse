@@ -14,10 +14,12 @@ import os
 # hostages, and getting dressed is now a negotiation.
 # v5 is the most human one: everyone has sat down for one
 # minute and woken up hours later, already tucked in.
+# v6 is the final: the day itself is on probation, and pants
+# are the reward it has not earned yet.
 ENTRY = (
-    "I meant to change at 9, but I sat down 'for one minute' and "
-    "woke up at 4 with a blanket on me, like someone had already "
-    "given up on my day."
+    "Getting dressed felt like signing a contract with a day I "
+    "hadn't agreed to, so I stayed in pajamas until it proved "
+    "it deserved pants."
 )
 
 
