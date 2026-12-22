@@ -19,9 +19,11 @@ import os
 # v7 beats it on the judge's order: funnier and more human.
 # Everyone has bargained with an alarm; the treaty framing
 # makes the pajamas a term of surrender, not a choice.
+# v8 is the most relatable yet: real effort, zero witnesses,
+# and the universe gets blamed for the change back.
 ENTRY = (
-    "My alarm went off at 7, I negotiated it down to a nap, and "
-    "staying in pajamas was part of the peace treaty."
+    "I put on real pants for a video call, nobody noticed, so I "
+    "took it as a sign from the universe and changed back."
 )
 
 
