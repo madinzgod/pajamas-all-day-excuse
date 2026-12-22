@@ -25,9 +25,11 @@ import os
 # technicality and the pajamas win it.
 # v10 gives the bed agency: standing up is now a police
 # matter, and staying in pajamas is just cooperating.
+# v11 promotes the pajamas to coworker: loyalty, not laziness,
+# is why nobody is changing before the deadline.
 ENTRY = (
-    "I was going to get dressed, but my bed filed a missing-"
-    "person report every time I stood up."
+    "These pajamas survived three naps and a snack run; at this "
+    "point changing would be abandoning a coworker."
 )
 
 
