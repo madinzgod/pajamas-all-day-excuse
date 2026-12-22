@@ -5,10 +5,12 @@ import os
 # The excuse needs a petty, concrete cause up front and the
 # punchline saved for the back half of the line. The courtroom
 # framing lands harder when the pajamas sound like a sentence
-# being served rather than a choice being defended.
+# being served rather than a choice being defended. The uniform
+# angle is stronger still: it reframes laziness as employment,
+# and the accidental clock-in makes the whole day a shift.
 ENTRY = (
-    "My jeans filed a restraining order after Thanksgiving, "
-    "so I'm serving the sentence in pajamas until further notice."
+    "These aren't pajamas, they're my work uniform — I work nights "
+    "in my dreams and accidentally clocked in at 9 a.m."
 )
 
 
