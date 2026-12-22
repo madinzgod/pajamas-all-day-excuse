@@ -10,9 +10,11 @@ import os
 # and the accidental clock-in makes the whole day a shift.
 # v3 goes human instead: a real attempt, undone by one neighbor
 # and the oldest force in the world, peer pressure.
+# v4 escalates the stakes: the pants are not dirty, they are
+# hostages, and getting dressed is now a negotiation.
 ENTRY = (
-    "I did put on real pants at noon, but then the doorbell rang, "
-    "it was my neighbor in pajamas, and peer pressure is real."
+    "My washing machine ate every pair of pants I own and left a "
+    "ransom note, so until negotiations end, it's pajamas."
 )
 
 
