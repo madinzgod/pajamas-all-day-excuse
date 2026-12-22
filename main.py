@@ -12,9 +12,12 @@ import os
 # and the oldest force in the world, peer pressure.
 # v4 escalates the stakes: the pants are not dirty, they are
 # hostages, and getting dressed is now a negotiation.
+# v5 is the most human one: everyone has sat down for one
+# minute and woken up hours later, already tucked in.
 ENTRY = (
-    "My washing machine ate every pair of pants I own and left a "
-    "ransom note, so until negotiations end, it's pajamas."
+    "I meant to change at 9, but I sat down 'for one minute' and "
+    "woke up at 4 with a blanket on me, like someone had already "
+    "given up on my day."
 )
 
 
